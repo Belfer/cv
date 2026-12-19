@@ -11,7 +11,7 @@
     <meta property="og:title" content="Conor Damery — Engine &amp; Systems Programmer" />
     <meta property="og:description" content="C/C++ engine and systems programmer across games, audio software and robotics. Technical lead on BAFTA-winning Atan (UE5, Steam); creator of MiniSynth." />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314161a'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23b1d4f1'%3ECD%3C/text%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=9" />
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -85,11 +85,14 @@
                     </article>
 
                     <article class="card">
+                        <div class="card-media">
+                            <img src="images/devl-editor.jpg" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
+                        </div>
                         <div class="card-body">
-                            <h3>R36S GameBootstrap</h3>
-                            <p class="card-role">Cross-platform engine · embedded &amp; desktop</p>
-                            <p>A game engine that runs on a constrained handheld (R36S) as well as on high-end machines. No STL and minimal dependencies, with custom memory allocators and a platform abstraction layer. It's organised as a series of branches, each adding one engine feature, so it can be used to teach engine development.</p>
-                            <ul class="tags"><li>C/C++</li><li>Custom allocators</li><li>Embedded</li><li>Platform layer</li></ul>
+                            <h3>devl engine</h3>
+                            <p class="card-role">Own engine · in active development</p>
+                            <p>Modular C++ engine succeeding my Gauntlet and R36S engines. Unreal-style module system with runtime, game and editor modules, plugins, and static or shared builds. Still porting features; my game Lighthouse is being built on it.</p>
+                            <ul class="tags"><li>C++</li><li>Engine architecture</li><li>Module system</li><li>Editor</li><li>Embedded</li></ul>
                             <p class="links"><a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">Devlog series →</a> <span class="muted">Source is private, available on request</span></p>
                         </div>
                     </article>
@@ -114,7 +117,7 @@
                         <div class="card-body">
                             <h3>GA Sandbox</h3>
                             <p class="card-role">Live-coding sandbox for 3D projective geometric algebra</p>
-                            <p>Built alongside a lecture series I gave at Breda University of Applied Sciences. Exposes the Klein C++/SIMD library to Wren scripts as planes, lines, points and motors with real operators and hot reload, and applies motors on the GPU without matrices. Includes four interactive lessons, a 68-case headless test suite and CI on GitHub Actions.</p>
+                            <p>Built for my lecture series at BUas. Klein (C++/SIMD) bound to Wren with real operators and hot reload, GPU motor rendering, interactive lessons, a 68-case test suite and CI.</p>
                             <ul class="tags"><li>PGA</li><li>C++</li><li>Wren scripting</li><li>GPU</li><li>CI</li><li>Teaching</li></ul>
                             <p class="links"><a href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer">Source on GitHub →</a></p>
                         </div>
@@ -161,18 +164,22 @@
                         <span class="mini-desc">2D particle effects engine and editor. C++, GLSL</span>
                     </a>
                     <a class="mini-card" href="https://github.com/Belfer/PhotonCaster" target="_blank" rel="noopener noreferrer">
+                        <img src="images/photoncaster.jpg" alt="" loading="lazy" onerror="this.remove()" />
                         <span class="mini-title">PhotonCaster</span>
                         <span class="mini-desc">Ray tracer and rasterizer for rendering 3D scenes. C++, GLSL</span>
                     </a>
                     <a class="mini-card" href="https://github.com/Belfer/VertexMorphAnimDemo" target="_blank" rel="noopener noreferrer">
+                        <img src="images/vertex-morph.gif" alt="" loading="lazy" onerror="this.remove()" />
                         <span class="mini-title">VertexMorph<wbr>AnimDemo</span>
                         <span class="mini-desc">Vertex morph animation demo. C++, OpenGL</span>
                     </a>
                     <a class="mini-card" href="https://github.com/Belfer/Platform-Engine" target="_blank" rel="noopener noreferrer">
+                        <img src="images/platform-engine.jpg" alt="" loading="lazy" onerror="this.remove()" />
                         <span class="mini-title">Platform-Engine</span>
                         <span class="mini-desc">2D platformer tutorial game. Java, libGDX, Box2D, Ashley ECS</span>
                     </a>
                 </div>
+                <p class="muted early-note">Writing engines since 2014, starting with a Java OpenGL engine and libGDX and Unity prototypes.</p>
             </section>
 
             <section id="writing" class="panel-section no-print">
@@ -192,7 +199,7 @@
                     <p class="date">2024 – present</p>
                     <ul>
                         <li>Built and released <a href="https://belfer.github.io/minisynth-docs/" target="_blank" rel="noopener noreferrer">MiniSynth</a>, a modular polyphonic synthesizer shipped as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux (v1.3.8).</li>
-                        <li>Developing a lightweight C++ engine for the R36S handheld (RK3326, embedded Linux) and desktop, with custom allocators, a platform layer and no STL.</li>
+                        <li>Developing devl, a modular C++ engine for desktop and handhelds (RK3326), succeeding my Gauntlet and R36S engines.</li>
                         <li>Writing a <a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">devlog</a> tutorial series on engine development, from toolchain setup to engine architecture.</li>
                     </ul>
                 </div>
@@ -246,7 +253,7 @@
                     <dt>Debug &amp; profiling</dt>
                     <dd>Visual Studio debugger &amp; profiler, RenderDoc, gdb, Valgrind, sanitizers</dd>
                     <dt>Libraries</dt>
-                    <dd>GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein (PGA), Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, cereal, Box2D, libGDX</dd>
+                    <dd>GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein (PGA), Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, LuaJIT, Bullet, yyjson, EOS SDK, cereal, Box2D, libGDX</dd>
                 </dl>
             </section>
 
@@ -272,6 +279,6 @@
         </div></div>
     </footer>
 
-    <script src="background.js"></script>
+    <script src="background.js?v=21"></script>
 </body>
 </html>

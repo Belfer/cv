@@ -12,7 +12,7 @@ Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winn
 
 - **[Atan](https://store.steampowered.com/app/2707360/Atan/)**: UE5 adventure game on Steam, BAFTA Student Award. Technical lead in a 38-person team; core mechanics in C++ on ALS Refactored, designer systems moved to native code, build pipeline.
 - **[MiniSynth](https://belfer.github.io/minisynth-docs/)**: Modular, polyphonic synthesizer released as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux. 74 node types, audio-rate patching, synths saved as plain text.
-- **R36S GameBootstrap** ([devlog series](https://belfer.github.io/devlog/); source private, on request): Cross-platform engine for embedded and desktop. No STL, custom allocators, platform abstraction layer, structured as teaching branches.
+- **devl engine** (source private, on request): Modular C++ engine succeeding my Gauntlet and R36S ([devlog](https://belfer.github.io/devlog/)) engines. Unreal-style module system, OpenGL renderer, reflection and editor; builds for Windows and aarch64 handhelds. Still porting features; my game Lighthouse is built on it.
 - **Gauntlet-like ([original](https://conorbuas.itch.io/gauntlet-like), [rework](https://conorbuas.itch.io/gauntlet-like-2), [video](https://www.youtube.com/watch?v=TsMkcSGBxxM))**: Solo arcade game built in four weeks on a custom engine, later rebuilt on a new engine with its own editor.
 - **[GA Sandbox](https://github.com/Belfer/GALectures)**: Live-coding sandbox for 3D projective geometric algebra, built alongside a lecture series given at Breda University of Applied Sciences. Klein (C++/SIMD) bound to Wren scripting with hot reload, interactive lessons, motor-based GPU rendering, a headless test suite and CI.
 - **[Crop Scanner Rover](https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/)**: Agricultural rover used at Wageningen University; I wrote the sensor-fusion algorithm.
@@ -28,7 +28,7 @@ Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winn
 
 | Role | Company | Dates |
 |---|---|---|
-| Independent Developer (MiniSynth, R36S engine, devlog) | Self-employed | 2024 – present |
+| Independent Developer (MiniSynth, devl engine, devlog) | Self-employed | 2024 – present |
 | Technical Lead (Atan) | Breda University of Applied Sciences | Sep 2023 – Jun 2024 |
 | Programmer (graphics engine & 3D tools for industrial HMI) | Pliant, Partner in Technical Solutions | Dec 2017 – Apr 2021 |
 | Lead Programmer (taxi-safety Android app: GPS tracking, panic alerts) | Cabalry Ltd. | Dec 2014 – May 2016 |
@@ -39,7 +39,7 @@ Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winn
 
 **Platforms:** Windows, Linux, macOS, Android, PS5 & Nintendo Switch (cross-platform architecture), embedded Linux (RK3326, Raspberry Pi)
 
-**Libraries:** GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein, Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, cereal, Box2D, libGDX
+**Libraries:** GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein, Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, LuaJIT, Bullet, yyjson, EOS SDK, cereal, Box2D, libGDX
 
 ## Education & awards
 
