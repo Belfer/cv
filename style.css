@@ -62,7 +62,9 @@ header h1 { margin: 0; font-size: 2.2rem; line-height: 1.15; color: var(--headin
 .role { margin: 0.25rem 0 0.1rem; font-size: 1.15rem; font-weight: 600; color: var(--accent); }
 .domains { margin: 0 0 0.75rem; color: var(--muted); font-size: 0.92rem; letter-spacing: 0.02em; }
 .pitch { margin: 0 0 0.5rem; max-width: 62ch; font-size: 1rem; }
-.meta { margin: 0 0 1rem; color: var(--muted); font-size: 0.92rem; }
+.meta { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.92rem; }
+.status { position: relative; padding-left: 1rem; margin: 0 0 1rem; font-size: 0.92rem; line-height: 1.6; color: var(--accent-strong); }
+.status-dot { position: absolute; left: 0; top: 0.55em; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: #5fd38d; box-shadow: 0 0 6px #5fd38d; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .print-only { display: none; }
 
