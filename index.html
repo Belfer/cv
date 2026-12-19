@@ -3,127 +3,273 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Conor Damery - Portfolio</title>
+    <title>Conor Damery — Engine &amp; Systems Programmer</title>
+    <meta name="description" content="Conor Damery, engine and systems programmer in Breda, NL. C/C++ engines, rendering, physics, audio DSP, multithreading, scripting and netcode, across games, audio software and robotics. Technical lead on BAFTA-winning Atan." />
+    <meta name="author" content="Conor Damery" />
+    <meta name="theme-color" content="#14161a" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Conor Damery — Engine &amp; Systems Programmer" />
+    <meta property="og:description" content="C/C++ engine and systems programmer across games, audio software and robotics. Technical lead on BAFTA-winning Atan (UE5, Steam); creator of MiniSynth." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314161a'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23b1d4f1'%3ECD%3C/text%3E%3C/svg%3E" />
     <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <div id="background-container" aria-hidden="true"></div>
 
     <header>
-        <div class="page panel">
-            <h1>Conor M. Damery</h1>
-            <p>Game Engine Programmer | Science Tech Enthusiast</p>
-            <p>Breda, North Brabant, Netherlands</p>
-            <p>Email: <a href="mailto:mike@alonica.net">mike@alonica.net</a> | Phone: +31 6 1270 1440</p>
-            <p><a href="https://github.com/Belfer" target="_blank" rel="noopener noreferrer">Github</a> | <a href="https://linkedin.com/in/conor-damery" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-        </div>
+        <div class="page"><div class="panel hero">
+            <h1>Conor Damery</h1>
+            <p class="role">Engine &amp; Systems Programmer</p>
+            <p class="domains">Real-time systems, from games to robotics</p>
+            <p class="pitch">C/C++ programmer who works across the whole stack: engine architecture, rendering, physics simulation, audio, multithreading, scripting and netcode. Technical lead on <a href="https://store.steampowered.com/app/2707360/Atan/" target="_blank" rel="noopener noreferrer">Atan</a>, winner of a BAFTA Student Award.</p>
+            <p class="meta">Breda, Netherlands · English &amp; Spanish</p>
+            <div class="actions">
+                <a class="btn btn-primary" href="contact.html">Contact me</a>
+                <a class="btn" href="Conor-Damery-CV.pdf" download>Download CV (PDF)</a>
+                <a class="btn" href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">Devlog</a>
+                <a class="btn" href="https://github.com/Belfer" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn" href="https://linkedin.com/in/conor-damery" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p class="print-only"><!--CV_EMAIL--><!--CV_PHONE-->github.com/Belfer · linkedin.com/in/conor-damery · belfer.github.io/devlog</p>
+        </div></div>
     </header>
 
-    <nav>
-        <div class="page nav-panel">
-            <a href="#about">About</a>
+    <nav aria-label="Sections">
+        <div class="page"><div class="nav-panel">
+            <a href="#projects">Projects</a>
+            <a href="#writing">Writing</a>
             <a href="#experience">Experience</a>
             <a href="#skills">Skills</a>
             <a href="#education">Education</a>
-            <a href="#awards">Awards</a>
-            <a href="#projects">Projects</a>
-        </div>
+        </div></div>
     </nav>
 
-    <main>
+    <main id="main">
         <div class="page content-panel">
             <section id="about" class="panel-section">
                 <h2>About</h2>
-                <p>I’m a mid-level game engine programmer specializing in C/C++11 with a low-level, memory-conscious approach and a preference for explicit control over codebases. I work on engine architecture, graphics, animation, physics, and tools, and have contributed to award-winning projects like Atan (BAFTA-winning student game released on Steam) and applied robotics systems, such as an agricultural crop-scanner rover used at Wageningen University.</p>
-                <p>Curious and creative, I thrive on solving complex problems, improving systems, and mentoring others who share my passion for deep technical learning. I enjoy collaborative, brainy environments where I can tinker, iterate, and bring new ideas to life. Always looking for the next challenge that combines technical depth and creative problem-solving.</p>
+                <p>I'm an engine and systems programmer working in C/C++, with a low-level, memory-conscious approach and a preference for explicit control over a codebase. I've shipped a BAFTA-winning game on Steam with Unreal Engine 5, released MiniSynth (a modular synthesizer and DAW plugin), built custom engines from scratch, written 3D tooling for industrial machines, developed the sensor fusion for an agricultural robot used at Wageningen University, and lectured on geometric algebra at Breda University of Applied Sciences.</p>
+            </section>
+
+            <section id="projects" class="panel-section">
+                <h2>Projects</h2>
+                <div class="cards">
+                    <article class="card card-featured no-print">
+                        <a class="card-media" href="https://store.steampowered.com/app/2707360/Atan/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2707360/header.jpg" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
+                        </a>
+                        <div class="card-body">
+                            <h3>Atan</h3>
+                            <p class="card-role">Technical Lead · 38-person team · BAFTA Student Award (Games)</p>
+                            <p>Adventure game set on a giant living colossus, built around traversal and climbing. I led the technical side, implemented core mechanics in C++ on top of the ALS Refactored animation system, moved designer-made systems into native code for performance, and set up the build pipeline.</p>
+                            <ul class="tags"><li>Unreal Engine 5</li><li>C++</li><li>Animation</li><li>Build pipelines</li></ul>
+                            <p class="links"><a href="https://store.steampowered.com/app/2707360/Atan/" target="_blank" rel="noopener noreferrer">Steam page →</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card card-featured">
+                        <div class="card-media">
+                            <video controls preload="none" playsinline poster="https://belfer.github.io/minisynth-docs/img/screenshots/editor-dark.png" aria-label="MiniSynth quick-start video">
+                                <source src="https://belfer.github.io/minisynth-docs/video/quick-start.webm" type="video/webm" />
+                                <source src="https://belfer.github.io/minisynth-docs/video/quick-start.mp4" type="video/mp4" />
+                            </video>
+                        </div>
+                        <div class="card-body">
+                            <h3>MiniSynth</h3>
+                            <p class="card-role">Own project · released product (v1.3.8)</p>
+                            <p>A modular, polyphonic synthesizer released as a standalone app and as a VST3/VST2 plugin for Windows, macOS and Linux. Any signal can be patched into any input at audio rate, across 74 node types: subtractive, wavetable, FM, additive, sample and granular synthesis, anti-aliased distortion, filters and effects. Synths are saved as plain text, and it ships with over sixty instruments.</p>
+                            <ul class="tags"><li>Audio DSP</li><li>VST3 / VST2</li><li>Node editor</li><li>Windows · macOS · Linux</li></ul>
+                            <p class="links"><a href="https://belfer.github.io/minisynth-docs/" target="_blank" rel="noopener noreferrer">Docs &amp; download →</a> <a href="https://github.com/Belfer/minisynth-docs/releases" target="_blank" rel="noopener noreferrer">Releases →</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-body">
+                            <h3>R36S GameBootstrap</h3>
+                            <p class="card-role">Cross-platform engine · embedded &amp; desktop</p>
+                            <p>A game engine that runs on a constrained handheld (R36S) as well as on high-end machines. No STL and minimal dependencies, with custom memory allocators and a platform abstraction layer. It's organised as a series of branches, each adding one engine feature, so it can be used to teach engine development.</p>
+                            <ul class="tags"><li>C/C++</li><li>Custom allocators</li><li>Embedded</li><li>Platform layer</li></ul>
+                            <p class="links"><a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">Devlog series →</a> <span class="muted">Source is private, available on request</span></p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <a class="card-media" href="https://www.youtube.com/watch?v=TsMkcSGBxxM" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="https://img.itch.zone/aW1hZ2UvMjc5ODYzMC8yNDU3NTgyNC5wbmc=/original/YO3kXc.png" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
+                        </a>
+                        <div class="card-body">
+                            <h3>Gauntlet-like (custom engine)</h3>
+                            <p class="card-role">Solo student project · own engine and editor</p>
+                            <p>An arcade game inspired by Gauntlet, made solo in four weeks on a custom-built engine, including the soundtrack. I later rebuilt it from scratch as a tech demo on a new engine with its own editor.</p>
+                            <ul class="tags"><li>Custom engine</li><li>Editor tooling</li><li>4-week build</li></ul>
+                            <p class="links"><a href="https://www.youtube.com/watch?v=TsMkcSGBxxM" target="_blank" rel="noopener noreferrer">Gameplay video →</a> <a href="https://conorbuas.itch.io/gauntlet-like-2" target="_blank" rel="noopener noreferrer">Rework →</a> <a href="https://conorbuas.itch.io/gauntlet-like" target="_blank" rel="noopener noreferrer">Original →</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <a class="card-media" href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="images/ga-sandbox.jpg" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
+                        </a>
+                        <div class="card-body">
+                            <h3>GA Sandbox</h3>
+                            <p class="card-role">Live-coding sandbox for 3D projective geometric algebra</p>
+                            <p>Built alongside a lecture series I gave at Breda University of Applied Sciences. Exposes the Klein C++/SIMD library to Wren scripts as planes, lines, points and motors with real operators and hot reload, and applies motors on the GPU without matrices. Includes four interactive lessons, a 68-case headless test suite and CI on GitHub Actions.</p>
+                            <ul class="tags"><li>PGA</li><li>C++</li><li>Wren scripting</li><li>GPU</li><li>CI</li><li>Teaching</li></ul>
+                            <p class="links"><a href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer">Source on GitHub →</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <a class="card-media video-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/" target="_blank" rel="noopener noreferrer" aria-label="Watch the crop scanner rover video on LinkedIn">
+                            <img src="https://media.licdn.com/dms/image/v2/D5605AQGVBMx0dTjVfg/feedshare-thumbnail_720_1280/feedshare-thumbnail_720_1280/0/1676494825287?e=2147483647&amp;v=beta&amp;t=lVESK6F3yHVMdy3UJDIqZ9ECrv3sWEFWbzn1S38joZ8" alt="" loading="lazy" onerror="this.remove()" />
+                            <span class="play" aria-hidden="true">▶ Watch on LinkedIn</span>
+                        </a>
+                        <div class="card-body">
+                            <h3>Crop Scanner Rover</h3>
+                            <p class="card-role">Core developer · robotics</p>
+                            <p>An agricultural rover used at Wageningen University. I was one of the main developers up to its first release, and wrote the algorithm that merges data from all of its sensors.</p>
+                            <ul class="tags"><li>Sensor fusion</li><li>Robotics</li><li>Algorithms</li></ul>
+                            <p class="links"><a href="https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/" target="_blank" rel="noopener noreferrer">Project post →</a></p>
+                        </div>
+                    </article>
+
+                    <article class="card no-print">
+                        <a class="card-media" href="https://buas.itch.io/remnants-in-the-sand" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                            <img src="https://img.itch.zone/aW1nLzkyODI2MjcucG5n/original/izOv3j.png" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
+                        </a>
+                        <div class="card-body">
+                            <h3>Remnants In The Sand</h3>
+                            <p class="card-role">Programmer (one of four) · BUas student team</p>
+                            <p>Third-person adventure on a desert alien planet, focused on exploration, stealth and environmental storytelling.</p>
+                            <ul class="tags"><li>Unreal Engine 5</li><li>Third-person</li><li>Stealth</li></ul>
+                            <p class="links"><a href="https://buas.itch.io/remnants-in-the-sand" target="_blank" rel="noopener noreferrer">Play on itch.io →</a></p>
+                        </div>
+                    </article>
+                </div>
+
+                <h3 class="subhead">Earlier graphics &amp; engine work</h3>
+                <div class="mini-cards">
+                    <a class="mini-card" href="https://github.com/Belfer/PointCloudViewer" target="_blank" rel="noopener noreferrer">
+                        <img src="https://raw.githubusercontent.com/Belfer/PointCloudViewer/master/screenshots/sc_GIF01.gif" alt="" loading="lazy" onerror="this.remove()" />
+                        <span class="mini-title">PointCloudViewer</span>
+                        <span class="mini-desc">Point cloud model viewer with lighting controls. C++</span>
+                    </a>
+                    <a class="mini-card" href="https://github.com/Belfer/Particles" target="_blank" rel="noopener noreferrer">
+                        <img src="https://raw.githubusercontent.com/Belfer/Particles/master/preview.png" alt="" loading="lazy" onerror="this.remove()" />
+                        <span class="mini-title">Particles</span>
+                        <span class="mini-desc">2D particle effects engine and editor. C++, GLSL</span>
+                    </a>
+                    <a class="mini-card" href="https://github.com/Belfer/PhotonCaster" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-title">PhotonCaster</span>
+                        <span class="mini-desc">Ray tracer and rasterizer for rendering 3D scenes. C++, GLSL</span>
+                    </a>
+                    <a class="mini-card" href="https://github.com/Belfer/VertexMorphAnimDemo" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-title">VertexMorph<wbr>AnimDemo</span>
+                        <span class="mini-desc">Vertex morph animation demo. C++, OpenGL</span>
+                    </a>
+                    <a class="mini-card" href="https://github.com/Belfer/Platform-Engine" target="_blank" rel="noopener noreferrer">
+                        <span class="mini-title">Platform-Engine</span>
+                        <span class="mini-desc">2D platformer tutorial game. Java, libGDX, Box2D, Ashley ECS</span>
+                    </a>
+                </div>
+            </section>
+
+            <section id="writing" class="panel-section no-print">
+                <h2>Writing</h2>
+                <p><a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer"><strong>Game Engine Devlog</strong></a>: a devlog about game engines, rendering and low-level systems. The current tutorial series builds a lightweight C++ engine for the R36S handheld from the ground up, with its own platform layer and minimal STL use.</p>
+                <ul class="posts">
+                    <li><a href="https://belfer.github.io/devlog/tutorial/2026/06/07/defining-the-engine/" target="_blank" rel="noopener noreferrer">Defining the Engine</a> <span class="muted">· Jun 2026 · engine architecture, C++</span></li>
+                    <li><a href="https://belfer.github.io/devlog/tutorial/2026/06/02/compiling-on-the-r36s/" target="_blank" rel="noopener noreferrer">Compiling on the R36S</a> <span class="muted">· Jun 2026 · SSH, CMake, Visual Studio toolchain</span></li>
+                </ul>
             </section>
 
             <section id="experience" class="panel-section">
                 <h2>Experience</h2>
 
-                <h3>Technical Lead — Breda University of Applied Sciences</h3>
-                <p><em>September 2023 – June 2024</em></p>
-                <ul>
-                    <li>Worked as a technical lead on "Atan", a game developed in Unreal Engine 5 and released on Steam.</li>
-                    <li>Implemented core mechanics in C++ using the ALS Refactored animation system.</li>
-                    <li>Ensured technical quality across multiple disciplines and refactored designer-created systems for performance.</li>
-                    <li>Set up build pipelines and contributed to QA process design.</li>
-                </ul>
+                <div class="job">
+                    <h3>Independent Developer <span class="org">— Breda, Netherlands</span></h3>
+                    <p class="date">2024 – present</p>
+                    <ul>
+                        <li>Built and released <a href="https://belfer.github.io/minisynth-docs/" target="_blank" rel="noopener noreferrer">MiniSynth</a>, a modular polyphonic synthesizer shipped as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux (v1.3.8).</li>
+                        <li>Developing a lightweight C++ engine for the R36S handheld (RK3326, embedded Linux) and desktop, with custom allocators, a platform layer and no STL.</li>
+                        <li>Writing a <a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">devlog</a> tutorial series on engine development, from toolchain setup to engine architecture.</li>
+                    </ul>
+                </div>
 
-                <h3>Programmer — Pliant – Partner in Technical Solutions</h3>
-                <p><em>December 2017 – April 2021</em></p>
-                <ul>
-                    <li>Led development of a graphics engine and 3D viewer tool for industrial systems.</li>
-                    <li>Authored complex 3D algorithms critical to HMI control and system operation.</li>
-                    <li>Worked with C#, WPF, OpenGL, and PLC programming (Beckhoff).</li>
-                    <li>Designed performance optimizations improving efficiency and UX in machine control environments.</li>
-                </ul>
+                <div class="job">
+                    <h3>Technical Lead <span class="org">— Breda University of Applied Sciences (Atan)</span></h3>
+                    <p class="date">Sep 2023 – Jun 2024</p>
+                    <ul>
+                        <li>Technical lead on Atan, a UE5 game released on Steam by a 38-person multidisciplinary team, which won a BAFTA Student Award.</li>
+                        <li>Implemented core mechanics in C++ using the ALS Refactored animation system.</li>
+                        <li>Refactored designer-built systems into native code to improve performance and gameplay.</li>
+                        <li>Set up build pipelines and helped design the QA process to keep the project stable and catch regressions.</li>
+                    </ul>
+                </div>
 
-                <h3>Lead Programmer — Cabalry Ltd.</h3>
-                <p><em>December 2014 – May 2016</em></p>
-                <ul>
-                    <li>Led development of Cabalry, a taxi security mobile app focusing on safety, reliability, and performance.</li>
-                </ul>
+                <div class="job">
+                    <h3>Programmer <span class="org">— Pliant, Partner in Technical Solutions</span></h3>
+                    <p class="date">Dec 2017 – Apr 2021 · C#, WPF, OpenGL, PLC programming (Beckhoff)</p>
+                    <ul>
+                        <li>Led development of a graphics engine and 3D viewer tool for industrial systems.</li>
+                        <li>Wrote the 3D algorithms used for HMI control and machine operation.</li>
+                        <li>Optimised performance and usability in machine-control environments.</li>
+                    </ul>
+                </div>
+
+                <div class="job">
+                    <h3>Lead Programmer <span class="org">— Cabalry Ltd.</span></h3>
+                    <p class="date">Dec 2014 – May 2016 · Android</p>
+                    <ul>
+                        <li>Led development of Cabalry, a taxi-safety app for Android.</li>
+                        <li>Built live GPS tracking and a panic-alert system, with a focus on reliability and performance.</li>
+                    </ul>
+                </div>
             </section>
 
             <section id="skills" class="panel-section">
                 <h2>Skills</h2>
-
-                <h3>Technical</h3>
-                <p>C/C++ • C# • Custom Game Engines • Unreal Engine • Unity • Godot • Computer Graphics • OpenGL • Vulkan • RenderDoc • Git • Perforce</p>
-                <p>Physics Engines • Scripting Integration • Multi-threaded Programming • Memory Management • Algorithms • Data Structures • Profiling and Optimization • PLC Programming (Beckhoff)</p>
-
-                <h3>Professional</h3>
-                <p>Technical Leadership • Cross-discipline Collaboration • Project Management • Jira • Build Pipelines • QA Integration</p>
-                
-                <h3>Languages</h3>
-                <p>English • Spanish</p>
+                <dl class="skills">
+                    <dt>Languages</dt>
+                    <dd>C, C++, C#, GLSL <span class="muted">· working knowledge: Lua, Python, Java</span></dd>
+                    <dt>Engine &amp; graphics</dt>
+                    <dd>Custom engines, engine architecture, rendering (OpenGL, Vulkan), animation, tools &amp; editors</dd>
+                    <dt>Systems</dt>
+                    <dd>Physics simulation, audio DSP &amp; plugins (VST3/VST2), multithreading, scripting integration, netcode</dd>
+                    <dt>Performance</dt>
+                    <dd>Memory management &amp; custom allocators, profiling &amp; optimisation, embedded targets</dd>
+                    <dt>Platforms</dt>
+                    <dd>Windows, Linux, macOS, Android, PS5 &amp; Nintendo Switch (cross-platform architecture), embedded Linux (RK3326, Raspberry Pi)</dd>
+                    <dt>Engines &amp; tools</dt>
+                    <dd>Unreal Engine 5, Unity, Godot, Visual Studio, CMake, Jenkins, CI/CD, Git, Perforce, Jira</dd>
+                    <dt>Debug &amp; profiling</dt>
+                    <dd>Visual Studio debugger &amp; profiler, RenderDoc, gdb, Valgrind, sanitizers</dd>
+                    <dt>Libraries</dt>
+                    <dd>GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein (PGA), Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, cereal, Box2D, libGDX</dd>
+                </dl>
             </section>
 
             <section id="education" class="panel-section">
-                <h2>Education</h2>
-
-                <h3>Breda University of Applied Sciences</h3>
-                <p>Game and Interactive Media Design — 2020 – 2024</p>
-
-                <h3>St. Johns Central College</h3>
-                <p>FETAC Level 6, Game and Interactive Media Design — 2014 – 2015</p>
-            </section>
-
-            <section id="awards" class="panel-section">
-                <h2>Awards</h2>
-                <p>BAFTA Student Award Winner for <strong>Atan</strong> (Games category).</p>
-            </section>
-
-            <section id="projects" class="panel-section">
-                <h2>Projects</h2>
-
-                <h3>Atan – Steam Game <a href="https://store.steampowered.com/app/2707360/Atan/" target="_blank" rel="noopener noreferrer">[Link]</a></h3>
-                <p>Adventure game set on a massive living colossus, focused on traversal, climbing mechanics, and environmental challenges.</p>
-
-                <h3>Remnants In The Sand – Itch Game <a href="https://buas.itch.io/remnants-in-the-sand" target="_blank" rel="noopener noreferrer">[Link]</a></h3>
-                <p>Third-person adventure game set on a desert alien planet, focused on exploration, stealth, and environmental storytelling.</p>
-
-                <h3>Gauntlet Remake <a href="https://conorbuas.itch.io/gauntlet-like" target="_blank" rel="noopener noreferrer">[Link 1]</a> <a href="https://conorbuas.itch.io/gauntlet-like-2" target="_blank" rel="noopener noreferrer">[Link 2]</a></h3>
-                <p>Link 1: Student project inspired by the arcade game Gauntlet, developed in four weeks using a custom-built engine.</p>
-                <p>Link 2: Prototype tech demo and full rework of the original project, featuring a newly developed custom game engine.</p>
-
-                <h3>R36S GameBootstrap — Cross-Platform Game Engine (Embedded & High-end) <a href="https://github.com/Belfer/r36s-gamebootstrap" target="_blank" rel="noopener noreferrer">[Link]</a></h3>
-                <p>Custom game engine targeting both constrained embedded devices and high-end systems, emphasizing minimal dependencies (including no STL), fine-grained control via custom memory allocators, and platform abstraction layers. Structured as progressive branches to serve as educational building blocks toward advanced engine features.</p>
-
-                <h3>Geometric Algebra / Projective Geometric Algebra <a href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer">[Link]</a></h3>
-                <p>Research and applied work in geometric algebra, including lectures at Breda University of Applied Sciences and applications of PGA concepts in game development.</p>
-
-                <h3>Crop Scanner Rover <a href="https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/" target="_blank" rel="noopener noreferrer">[Link]</a></h3>
-                <p>I was one of the main developers working on this machine until it's first release, my main contribution was the algorithm that merged the data together from all the sensors.</p> 
+                <h2>Education &amp; Awards</h2>
+                <div class="job">
+                    <h3>Breda University of Applied Sciences</h3>
+                    <p class="date">Game and Interactive Media Design · 2020 – present (resumed Sep 2026 after a two-year break)</p>
+                </div>
+                <div class="job">
+                    <h3>St. John's Central College, Cork</h3>
+                    <p class="date">FETAC Level 6, Game and Interactive Media Design · 2014 – 2015</p>
+                </div>
+                <p><strong>BAFTA Student Award</strong> (Games) for Atan · edX Verified Certificate: Computer Graphics</p>
             </section>
         </div>
     </main>
-    
+
     <footer>
-        <div class="page panel">
-            <p>&copy; 2025 Conor M. Damery</p>
-        </div>
+        <div class="page"><div class="panel footer-panel">
+            <p>&copy; 2026 Conor Damery</p>
+            <p class="muted">The background is a real-time domain-warped noise shader written in WebGL2, built on <a href="https://iquilezles.org/articles/warp/" target="_blank" rel="noopener noreferrer">Inigo Quilez's domain-warping technique</a>. <a href="https://github.com/Belfer/cv/blob/main/background.js" target="_blank" rel="noopener noreferrer">View the source</a>.</p>
+        </div></div>
     </footer>
 
     <script src="background.js"></script>

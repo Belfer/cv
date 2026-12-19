@@ -1,4 +1,4 @@
-// Based on Quilez "warp" domain-warped FBM with smooth mouse-direction influence and page-scroll offset.
+// Based on Inigo Quilez's domain-warped FBM (https://iquilezles.org/articles/warp/), with smooth mouse-direction influence and page-scroll offset.
 (function () {
   const container = document.getElementById('background-container');
   if (!container) return;
@@ -10,17 +10,14 @@
   canvas.setAttribute('aria-hidden', 'true');
   container.appendChild(canvas);
 
-  const gl = canvas.getContext('webgl2', { antialias: false }) ||
-             canvas.getContext('webgl', { antialias: false });
+  // The shader is GLSL ES 3.00, so WebGL2 is required. Without it the CSS gradient shows instead.
+  const gl = canvas.getContext('webgl2', { antialias: false });
   if (!gl) {
-    console.warn('WebGL not supported');
+    container.removeChild(canvas);
     return;
   }
 
-  const isWebGL2 = !!gl.createVertexArray;
-  if (!isWebGL2) {
-    console.warn('WebGL2 not available — shader expects WebGL2 (GLSL ES 3.00). Use modern browser for best results.');
-  }
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   const DPR = Math.min(window.devicePixelRatio || 1, 1.5);
 
@@ -138,7 +135,7 @@ void main() {
     col = 1.0 - col;
     col = 1.1*col*col;
 
-    fragColor = vec4( col, 1.0 );
+    fragColor = vec4( col*0.35, 1.0 );
 }
 `;
 
@@ -149,7 +146,7 @@ void main() {
     if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
       console.error('Shader compile error:', gl.getShaderInfoLog(s));
       gl.deleteShader(s);
-      throw new Error('Shader compile error');
+      return null;
     }
     return s;
   }
@@ -157,12 +154,15 @@ void main() {
   const vs = compile(gl.VERTEX_SHADER, vertSrc);
   const fs = compile(gl.FRAGMENT_SHADER, fragSrc);
   const prog = gl.createProgram();
-  gl.attachShader(prog, vs);
-  gl.attachShader(prog, fs);
-  gl.linkProgram(prog);
-  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
-    console.error('Program link error:', gl.getProgramInfoLog(prog));
-    throw new Error('Program link error');
+  if (vs && fs) {
+    gl.attachShader(prog, vs);
+    gl.attachShader(prog, fs);
+    gl.linkProgram(prog);
+  }
+  if (!vs || !fs || !gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+    if (vs && fs) console.error('Program link error:', gl.getProgramInfoLog(prog));
+    container.removeChild(canvas);
+    return;
   }
 
   // Buffer setup
@@ -197,7 +197,7 @@ void main() {
   const parallaxEffect = 0.15;
   let smoothedDir = [0.0, 0.0];
 
-  const paletteIntensity = 0.65;
+  const paletteIntensity = 0.85;
   const palettePeriod = 60.0;
 
   // Nicaragua-inspired (blues + white)
@@ -263,21 +263,15 @@ void main() {
     }
   }
 
-  window.addEventListener('resize', resize);
-  const ro = new ResizeObserver(resize);
-  ro.observe(container);
-  resize();
-
   // Render loop
+  const palette = new Float32Array(15);
   const start = performance.now();
-  function render() {
-    const now = (performance.now() - start) / 1000;
+  let rafId = 0;
 
+  function drawFrame(now) {
     mouseDelta[0] *= 0.86;
     mouseDelta[1] *= 0.86;
     const scrollNorm = getScrollNormalized();
-
-    resize();
 
     gl.useProgram(prog);
     gl.bindVertexArray(vao);
@@ -291,7 +285,6 @@ void main() {
 
     // Palette crossfade
     const t = 0.5 * (1 + Math.sin(now * 2 * Math.PI / palettePeriod));
-    const palette = new Float32Array(15);
     for (let i = 0; i < 15; i++) {
       palette[i] = palNica[i] * (1 - t) + palIrish[i] * t;
       palette[i] *= paletteIntensity;
@@ -303,9 +296,32 @@ void main() {
 
     gl.bindVertexArray(null);
     gl.useProgram(null);
-
-    requestAnimationFrame(render);
   }
 
-  requestAnimationFrame(render);
+  function loop() {
+    drawFrame((performance.now() - start) / 1000);
+    rafId = requestAnimationFrame(loop);
+  }
+
+  // Animate unless the user prefers reduced motion (then draw a single still frame),
+  // and stop rendering entirely while the tab is hidden.
+  function update() {
+    cancelAnimationFrame(rafId);
+    rafId = 0;
+    if (document.hidden) return;
+    if (reduceMotion.matches) drawFrame(0);
+    else rafId = requestAnimationFrame(loop);
+  }
+
+  function onResize() {
+    resize();
+    if (reduceMotion.matches) drawFrame(0);
+  }
+
+  window.addEventListener('resize', onResize);
+  new ResizeObserver(onResize).observe(container);
+  document.addEventListener('visibilitychange', update);
+  reduceMotion.addEventListener('change', update);
+  resize();
+  update();
 })();

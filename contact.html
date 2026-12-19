@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Conor Damery</title>
+    <meta name="description" content="Send Conor Damery a message about a role, a project or a collaboration." />
+    <meta name="theme-color" content="#14161a" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314161a'/%3E%3Ctext x='32' y='42' font-family='Segoe UI,Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23b1d4f1'%3ECD%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="background-container" aria-hidden="true"></div>
+
+    <header>
+        <div class="page"><div class="panel hero hero-compact">
+            <p class="back"><a href="./">← Back to portfolio</a></p>
+            <h1>Get in touch</h1>
+            <p class="pitch">Hiring for an engine, systems or tools role, or have a project in mind? Send me a message and I'll reply by email.</p>
+        </div></div>
+    </header>
+
+    <main id="main">
+        <div class="page content-panel">
+            <section class="panel-section">
+                <!--
+                  Messages are delivered by Web3Forms (https://web3forms.com).
+                  The access key below is public by design: it only lets this form send to the
+                  inbox it was created for, and it does not reveal that address.
+                -->
+                <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                    <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+                    <input type="hidden" name="subject" value="New message from your portfolio" />
+                    <input type="hidden" name="from_name" value="Portfolio contact form" />
+                    <!-- Honeypot: real visitors never see or fill this. -->
+                    <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+                    <div class="field-row">
+                        <label>Your name
+                            <input type="text" name="name" required autocomplete="name" maxlength="100" />
+                        </label>
+                        <label>Your email
+                            <input type="email" name="email" required autocomplete="email" maxlength="200" />
+                        </label>
+                    </div>
+                    <label><span>Company or project <span class="muted">(optional)</span></span>
+                        <input type="text" name="company" autocomplete="organization" maxlength="150" />
+                    </label>
+                    <label>Message
+                        <textarea name="message" rows="7" required maxlength="5000"></textarea>
+                    </label>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Send message</button>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </div>
+                </form>
+                <p class="muted small">Prefer another channel? Find me on <a href="https://linkedin.com/in/conor-damery" target="_blank" rel="noopener noreferrer">LinkedIn</a> or <a href="https://github.com/Belfer" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="page"><div class="panel footer-panel">
+            <p>&copy; 2026 Conor Damery</p>
+        </div></div>
+    </footer>
+
+    <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var status = document.getElementById('form-status');
+      var button = form.querySelector('button[type="submit"]');
+      var key = form.elements.access_key.value;
+
+      function setStatus(text, kind) {
+        status.textContent = text;
+        status.className = 'form-status' + (kind ? ' ' + kind : '');
+      }
+
+      // Until a real access key is filled in, keep the form from posting anywhere.
+      if (!key || key.indexOf('YOUR_') === 0) {
+        button.disabled = true;
+        setStatus('The contact form isn\'t set up yet. Please reach out on LinkedIn in the meantime.', 'error');
+        return;
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!form.reportValidity()) return;
+        button.disabled = true;
+        setStatus('Sending…');
+        fetch(form.action, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: new FormData(form)
+        })
+          .then(function (r) { return r.json().catch(function () { return {}; }); })
+          .then(function (data) {
+            if (data && data.success) {
+              form.reset();
+              setStatus('Thanks, your message was sent. I\'ll get back to you soon.', 'ok');
+            } else {
+              setStatus('Sorry, that didn\'t go through. Please try again, or reach out on LinkedIn.', 'error');
+            }
+          })
+          .catch(function () {
+            setStatus('Couldn\'t reach the mail service. Check your connection and try again.', 'error');
+          })
+          .then(function () { button.disabled = false; });
+      });
+    })();
+    </script>
+    <script src="background.js"></script>
+</body>
+</html>

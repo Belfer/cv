@@ -1,118 +1,55 @@
-# Conor Damery  
-Game Engine Programmer | Science Tech Enthusiast  
-Breda, North Brabant, Netherlands  
-Email: mike@alonica.net | Phone: +31 6 1270 1440  
-[Github](https://github.com/Belfer) | [Linkedin](https://linkedin.com/in/conor-damery)
+# Conor Damery
+**Engine & Systems Programmer** · Real-time systems, from games to robotics · Breda, Netherlands
+
+C/C++ programmer who works across the whole stack: engine architecture, rendering, physics simulation, audio, multithreading, scripting and netcode.
+Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winner of a BAFTA Student Award.
+
+[Devlog](https://belfer.github.io/devlog/) · [GitHub](https://github.com/Belfer) · [LinkedIn](https://linkedin.com/in/conor-damery) · [Contact](https://belfer.github.io/cv/contact.html) · [CV (PDF)](Conor-Damery-CV.pdf)
 
 ---
 
-## About
+## Featured projects
 
-I’m a mid-level game engine programmer specializing in C/C++11 with a low-level, memory-conscious approach and a preference for explicit control over codebases. I work on engine architecture, graphics, animation, physics, and tools, and have contributed to award-winning projects like Atan (BAFTA-winning student game released on Steam) and applied robotics systems, such as an agricultural crop-scanner rover used at Wageningen University.
+- **[Atan](https://store.steampowered.com/app/2707360/Atan/)**: UE5 adventure game on Steam, BAFTA Student Award. Technical lead in a 38-person team; core mechanics in C++ on ALS Refactored, designer systems moved to native code, build pipeline.
+- **[MiniSynth](https://belfer.github.io/minisynth-docs/)**: Modular, polyphonic synthesizer released as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux. 74 node types, audio-rate patching, synths saved as plain text.
+- **R36S GameBootstrap** ([devlog series](https://belfer.github.io/devlog/); source private, on request): Cross-platform engine for embedded and desktop. No STL, custom allocators, platform abstraction layer, structured as teaching branches.
+- **Gauntlet-like ([original](https://conorbuas.itch.io/gauntlet-like), [rework](https://conorbuas.itch.io/gauntlet-like-2), [video](https://www.youtube.com/watch?v=TsMkcSGBxxM))**: Solo arcade game built in four weeks on a custom engine, later rebuilt on a new engine with its own editor.
+- **[GA Sandbox](https://github.com/Belfer/GALectures)**: Live-coding sandbox for 3D projective geometric algebra, built alongside a lecture series given at Breda University of Applied Sciences. Klein (C++/SIMD) bound to Wren scripting with hot reload, interactive lessons, motor-based GPU rendering, a headless test suite and CI.
+- **[Crop Scanner Rover](https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/)**: Agricultural rover used at Wageningen University; I wrote the sensor-fusion algorithm.
+- **[Remnants In The Sand](https://buas.itch.io/remnants-in-the-sand)**: UE5 third-person stealth/exploration student game; one of four programmers.
 
-Curious and creative, I thrive on solving complex problems, improving systems, and mentoring others who share my passion for deep technical learning. I enjoy collaborative, brainy environments where I can tinker, iterate, and bring new ideas to life. Always looking for the next challenge that combines technical depth and creative problem-solving.
+**Earlier graphics & engine work:** [PointCloudViewer](https://github.com/Belfer/PointCloudViewer) (C++) · [Particles](https://github.com/Belfer/Particles), a 2D particle engine and editor (C++, GLSL) · [PhotonCaster](https://github.com/Belfer/PhotonCaster), a ray tracer and rasterizer (C++, GLSL) · [VertexMorphAnimDemo](https://github.com/Belfer/VertexMorphAnimDemo) (C++, OpenGL) · [Platform-Engine](https://github.com/Belfer/Platform-Engine) (Java, libGDX)
 
----
+## Writing
+
+[Game Engine Devlog](https://belfer.github.io/devlog/): tutorials on game engines, rendering and low-level systems, currently building a C++ engine for the R36S handheld.
 
 ## Experience
 
-### Technical Lead  
-**Breda University of Applied Sciences**  
-*September 2023 – June 2024*
-
-Worked as a technical lead on "Atan", a game developed in Unreal Engine 5 and released on Steam. Contributed within a 38-person multidisciplinary team.  
-Responsibilities and contributions included:
-
-- Implemented core mechanics in C++ using the ALS Refactored animation system.
-- Ensured technical quality across multiple disciplines.
-- Refactored designer-created systems and integrated them with native code to improve performance and gameplay.
-- Set up build pipelines to maintain project stability and streamline development workflows.
-- Contributed to QA process design to prevent regressions and maintain feature quality.
-
-Atan received a BAFTA Student Award in the Games category.
-
----
-
-### Programmer  
-**Pliant – Partner in Technical Solutions**  
-*December 2017 – April 2021*
-
-- Led development of a graphics engine and 3D viewer tool for industrial systems.
-- Authored complex 3D algorithms critical to system operation and HMI control.
-- Worked with C#, WPF, OpenGL, and PLC programming (Beckhoff).
-- Designed performance optimizations that improved efficiency and user experience in machine control environments.
-
----
-
-### Lead Programmer  
-**Cabalry Ltd.**  
-*December 2014 – May 2016*
-
-- Led development of Cabalry, a taxi security mobile app.
-- Implemented core features focused on safety, reliability, and performance.
-
----
-
-## Education
-
-**Breda University of Applied Sciences**  
-Game and Interactive Media Design  
-2020 – 2024
-
-**St. Johns Central College**  
-FETAC Level 6, Game and Interactive Media Design  
-2014 – 2015
-
----
+| Role | Company | Dates |
+|---|---|---|
+| Independent Developer (MiniSynth, R36S engine, devlog) | Self-employed | 2024 – present |
+| Technical Lead (Atan) | Breda University of Applied Sciences | Sep 2023 – Jun 2024 |
+| Programmer (graphics engine & 3D tools for industrial HMI) | Pliant, Partner in Technical Solutions | Dec 2017 – Apr 2021 |
+| Lead Programmer (taxi-safety Android app: GPS tracking, panic alerts) | Cabalry Ltd. | Dec 2014 – May 2016 |
 
 ## Skills
 
-**Technical:**  
-C/C++ • C# • Custom Game Engines • Unreal Engine • Unity • Godot • Computer Graphics • OpenGL • Vulkan • Git • Perforce  
-Physics Engines • Scripting Integration • Multi-threaded Programming • Memory Management • Algorithms • Data Structures • Profiling and Optimization • PLC Programming (Beckhoff)
+**C, C++, C#, GLSL** (working knowledge: Lua, Python, Java) · custom engines · rendering (OpenGL, Vulkan) · animation · physics simulation · audio DSP & VST plugins · multithreading · scripting integration · netcode · memory management · profiling · robotics & sensor fusion · Unreal Engine 5, Unity, Godot · Visual Studio, CMake, Jenkins, CI/CD · RenderDoc, gdb, Valgrind, sanitizers · Git, Perforce
 
-**Professional:**  
-Technical Leadership • Cross-discipline Collaboration • Project Management • Jira • Build Pipelines • QA Integration
+**Platforms:** Windows, Linux, macOS, Android, PS5 & Nintendo Switch (cross-platform architecture), embedded Linux (RK3326, Raspberry Pi)
 
-**Languages:**  
-English • Spanish
+**Libraries:** GLFW, SDL2, SFML, glad/GLEW, Dear ImGui, GLM, Klein, Assimp, cgltf, tinyobjloader, stb, miniaudio, ENet, Wren, cereal, Box2D, libGDX
 
----
+## Education & awards
 
-## Career Highlights
-
-- BAFTA Student Award Winner for *Atan* (Games category).  
-- Contributed to the development of multiple software projects spanning game engines, games, desktop and mobile applications, and PLC machine control.
-- Implemented optimization strategies to improve performance and maintain technical quality.
-- Led and coordinated development efforts across multiple disciplines.
-- Developed innovative solutions to complex engineering challenges.
+- Breda University of Applied Sciences: Game and Interactive Media Design (2020 – present; resumed Sep 2026 after a two-year break)
+- St. John's Central College: FETAC Level 6, Game and Interactive Media Design (2014 – 2015)
+- BAFTA Student Award (Games) for Atan
+- edX Verified Certificate: Computer Graphics
 
 ---
 
-## Projects
+### About this site
 
-**R36S GameBootstrap — Cross-Platform Game Engine (Embedded & High-end) [Link](https://github.com/Belfer/r36s-gamebootstrap)**
-Custom game engine targeting both constrained embedded devices and high-end systems, emphasizing minimal dependencies (including no STL), fine-grained control via custom memory allocators, and platform abstraction layers. Structured as progressive branches to serve as educational building blocks toward advanced engine features.  
-
-**Geometric Algebra / Projective Geometric Algebra [Link](https://github.com/Belfer/GALectures)**  
-Research and applied work in geometric algebra, including lectures at Breda University of Applied Sciences and applications of PGA concepts in game development.  
-
-**Crop Scanner Rover [Link](https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/)**  
-Contributed as a core developer to the first release of this machine, primarily designing the algorithm to merge data from multiple sensors.  
-
-**Atan — Steam Game [Link](https://store.steampowered.com/app/2707360/Atan/)**  
-Adventure game set on a massive living colossus, focused on traversal, climbing mechanics, and environmental challenges.  
-
-**Remnants In The Sand — Itch Game [Link](https://buas.itch.io/remnants-in-the-sand)**  
-Third-person adventure game set on a desert alien planet, focused on exploration, stealth, and environmental storytelling.  
-
-**Gauntlet Remake [Link 1](https://conorbuas.itch.io/gauntlet-like) | [Link 2](https://conorbuas.itch.io/gauntlet-like-2)**  
-**Link 1:** Student project inspired by the arcade game *Gauntlet*, developed in four weeks using a custom-built engine.  
-**Link 2:** Prototype tech demo and full rework of the original project, featuring a newly developed custom game engine.  
-
----
-
-## Certifications
-
-- edX Verified Certificate – Computer Graphics  
-- Creating a Game Environment in Blender and Unity – LinkedIn
+Static HTML/CSS. The animated background is a domain-warped noise shader in WebGL2 ([background.js](background.js)), built on [Inigo Quilez's domain-warping technique](https://iquilezles.org/articles/warp/). The page has a print layout for the CV. `python tools/build-cv-pdf.py` builds `Conor-Damery-CV.pdf` from it, filling in contact details from a local, git-ignored `cv-private.json` so they never appear in the site's source. The contact page sends messages through [Web3Forms](https://web3forms.com).
