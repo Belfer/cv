@@ -92,35 +92,37 @@
                         <div class="card-body">
                             <h3>devl engine</h3>
                             <p class="card-role">Own engine · in active development</p>
-                            <p>Modular C++ engine succeeding my bx and R36S engines. Unreal-style module system with runtime, game and editor modules, plugins, and static or shared builds. Still porting features; my game Lighthouse is being built on it.</p>
+                            <p>Modular C++ engine succeeding my Gauntlet and R36S engines. Unreal-style module system with runtime, game and editor modules, plugins, and static or shared builds. Still porting features; my game Lighthouse is being built on it.</p>
                             <ul class="tags"><li>C++</li><li>Engine architecture</li><li>Module system</li><li>Editor</li><li>Embedded</li></ul>
                             <p class="links"><a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">Devlog series →</a> <span class="muted">Source is private, available on request</span></p>
                         </div>
                     </article>
 
                     <article class="card">
-                        <a class="card-media" href="https://conorbuas.itch.io/gauntlet-like-2" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
-                            <img src="images/gauntlet.jpg" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
-                        </a>
+                        <div class="card-media">
+                            <video autoplay muted loop playsinline preload="metadata" poster="images/gauntlet.jpg" aria-label="Dungeon demo gameplay on the Gauntlet engine">
+                                <source src="images/gauntlet.mp4" type="video/mp4" />
+                            </video>
+                        </div>
                         <div class="card-body">
-                            <h3>Gauntlet-like (custom engine)</h3>
-                            <p class="card-role">Solo student project · own engine and editor</p>
-                            <p>An arcade game inspired by Gauntlet, made solo in four weeks on a custom-built engine, including the soundtrack. I later rebuilt it from scratch as a tech demo on bx, my next engine, with its own editor.</p>
-                            <ul class="tags"><li>Custom engine</li><li>Editor tooling</li><li>4-week build</li></ul>
-                            <p class="links"><a href="https://www.youtube.com/watch?v=TsMkcSGBxxM" target="_blank" rel="noopener noreferrer">Gameplay video →</a> <a href="https://conorbuas.itch.io/gauntlet-like-2" target="_blank" rel="noopener noreferrer">Rework →</a> <a href="https://conorbuas.itch.io/gauntlet-like" target="_blank" rel="noopener noreferrer">Original →</a></p>
+                            <h3>Gauntlet engine</h3>
+                            <p class="card-role">Own engine and editor · began as a 4-week student game</p>
+                            <p>Named after the arcade clone I first built solo in four weeks. Wren gameplay with a script debugger, a scriptable render pipeline, shader-driven materials and soft shadows. Its Dungeon demo has three heroes and three levels.</p>
+                            <ul class="tags"><li>C++</li><li>Engine architecture</li><li>Editor</li><li>Wren scripting</li><li>Rendering</li></ul>
+                            <p class="links"><a href="https://conorbuas.itch.io/gauntlet-like" target="_blank" rel="noopener noreferrer">Original game →</a> <span class="muted">Source is private, available on request</span></p>
                         </div>
                     </article>
 
                     <article class="card">
-                        <a class="card-media" href="https://belfer.github.io/KaleidoGA/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+                        <a class="card-media" href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
                             <img src="images/kaleido.jpg" alt="" loading="lazy" onerror="this.closest('.card-media').remove()" />
                         </a>
                         <div class="card-body">
                             <h3>Kaleido</h3>
                             <p class="card-role">Live-coding sandbox for geometric algebra</p>
-                            <p>Started for my lecture series at BUas. Klein PGA in Wren with real operators and hot reload, matrix-free GPU motors, 11 interactive scenes, animated lessons with MP4 export and 106 tests in CI.</p>
+                            <p>Started for my lecture series at BUas. A studio for live-coding Klein PGA in Wren, with hot reload and a debugger, matrix-free GPU motors, 11 interactive scenes, animated lessons and 106 tests in CI.</p>
                             <ul class="tags"><li>PGA</li><li>C++</li><li>Wren scripting</li><li>GPU</li><li>CI</li><li>Teaching</li></ul>
-                            <p class="links"><a href="https://github.com/Belfer/KaleidoGA" target="_blank" rel="noopener noreferrer">Source on GitHub →</a> <a href="https://belfer.github.io/KaleidoGA/" target="_blank" rel="noopener noreferrer">Docs →</a></p>
+                            <p class="links"><a href="https://github.com/Belfer/GALectures" target="_blank" rel="noopener noreferrer">Source on GitHub →</a> <a href="https://github.com/Belfer/ImWren" target="_blank" rel="noopener noreferrer">ImWren debugger →</a></p>
                         </div>
                     </article>
 
@@ -200,7 +202,7 @@
                     <p class="date">2024 – present</p>
                     <ul>
                         <li>Built and released <a href="https://belfer.github.io/minisynth-docs/" target="_blank" rel="noopener noreferrer">MiniSynth</a>, a modular polyphonic synthesizer shipped as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux (v1.3.8).</li>
-                        <li>Developing devl, a modular C++ engine for desktop and handhelds (RK3326), succeeding my bx and R36S engines.</li>
+                        <li>Developing devl, a modular C++ engine for desktop and handhelds (RK3326), succeeding my Gauntlet and R36S engines.</li>
                         <li>Writing a <a href="https://belfer.github.io/devlog/" target="_blank" rel="noopener noreferrer">devlog</a> tutorial series on engine development, from toolchain setup to engine architecture.</li>
                     </ul>
                 </div>
@@ -281,5 +283,6 @@
     </footer>
 
     <script src="background.js?v=21"></script>
+    <script>if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });</script>
 </body>
 </html>
