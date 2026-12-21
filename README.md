@@ -12,8 +12,8 @@ Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winn
 
 - **[Atan](https://store.steampowered.com/app/2707360/Atan/)**: UE5 adventure game on Steam, BAFTA Student Award. Technical lead in a 38-person team; core mechanics in C++ on ALS Refactored, designer systems moved to native code, build pipeline.
 - **[MiniSynth](https://belfer.github.io/minisynth-docs/)**: Modular, polyphonic synthesizer released as a standalone app and VST3/VST2 plugin for Windows, macOS and Linux. 74 node types, audio-rate patching, synths saved as plain text.
-- **devl engine** (source private, on request): Modular C++ engine succeeding my Gauntlet and R36S ([devlog](https://belfer.github.io/devlog/)) engines, and rpix, an earlier attempt on the Gauntlet engine at the same goal for Raspberry Pi. Unreal-style module system, OpenGL renderer, reflection and editor; builds for Windows and aarch64 handhelds. Still porting features; my game Lighthouse is built on it.
-- **Gauntlet engine** (source private, on request; [original game](https://conorbuas.itch.io/gauntlet-like)): My C++ engine and editor, named after the arcade clone I first built solo in four weeks as a student. Wren-scripted gameplay with an in-editor script debugger, a scriptable render pipeline (HDR, bloom, outlines), materials whose properties come from their shaders, soft torch shadows, Unreal-style GameObject assets and one-click packaging. Its Dungeon demo has three playable heroes and three levels.
+- **Devl Engine** (source private, on request): Modular C++ engine succeeding my Gauntlet and R36S ([devlog](https://belfer.github.io/devlog/)) engines, and rpix, an earlier attempt on the Gauntlet engine at the same goal for Raspberry Pi. Unreal-style module system, OpenGL renderer, reflection and editor; builds for Windows and aarch64 handhelds. Still porting features; my game Lighthouse is built on it.
+- **Gauntlet Engine** (source private, on request; [original game](https://conorbuas.itch.io/gauntlet-like)): My C++ engine and editor, named after the arcade clone I first built solo in four weeks as a student. Wren-scripted gameplay with an in-editor script debugger, a scriptable render pipeline (HDR, bloom, outlines), materials whose properties come from their shaders, soft torch shadows, Unreal-style GameObject assets and one-click packaging. Its Dungeon demo has three playable heroes and three levels.
 - **[Kaleido](https://belfer.github.io/Kaleido/)**: Live-coding studio for geometric algebra, started alongside a lecture series given at Breda University of Applied Sciences. Klein PGA bound to Wren with hot reload, a script editor and debugger (my [ImWren](https://github.com/Belfer/ImWren) library), GPU motor rendering with no matrices, 11 interactive scenes (physics, IK skinning, a mirror puzzle, networking), animated lessons with MP4 export, a headless mode and 106 tests in CI.
 - **[Crop Scanner Rover](https://www.linkedin.com/feed/update/urn:li:activity:7034537858061201409/)**: Agricultural rover used at Wageningen University; I wrote the sensor-fusion algorithm.
 - **[Remnants In The Sand](https://buas.itch.io/remnants-in-the-sand)**: UE5 third-person stealth/exploration student game; one of four programmers.
@@ -28,7 +28,7 @@ Technical lead on [Atan](https://store.steampowered.com/app/2707360/Atan/), winn
 
 | Role | Company | Dates |
 |---|---|---|
-| Independent Developer (MiniSynth, devl engine, devlog) | Self-employed | 2024 – present |
+| Independent Developer (MiniSynth, Devl Engine, devlog) | Self-employed | 2024 – present |
 | Technical Lead (Atan) | Breda University of Applied Sciences | Sep 2023 – Jun 2024 |
 | Programmer (graphics engine & 3D tools for industrial HMI) | Pliant, Partner in Technical Solutions | Dec 2017 – Apr 2021 |
 | Lead Programmer (taxi-safety Android app: GPS tracking, panic alerts) | Cabalry Ltd. | Dec 2014 – May 2016 |
